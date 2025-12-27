@@ -1,0 +1,34 @@
+# Core Dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+scikit-image>=0.21.0
+
+# Deep Learning
+tensorflow>=2.13.0
+keras>=2.13.0
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Model Persistence
+joblib>=1.3.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Jupyter (Optional)
+jupyter>=1.0.0
+ipython>=8.0.0
+notebook>=7.0.0
+
+# Feature Extraction
+scipy>=1.11.0
